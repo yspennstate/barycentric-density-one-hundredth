@@ -1,0 +1,675 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,mathtools}
+\usepackage{array,longtable}
+\ifdefined\pdfglyphtounicode
+\pdfglyphtounicode{parenleftbig}{0028}
+\pdfglyphtounicode{parenrightbig}{0029}
+\pdfglyphtounicode{parenleftBig}{0028}
+\pdfglyphtounicode{parenrightBig}{0029}
+\pdfglyphtounicode{producttext}{220F}
+\pdfglyphtounicode{productdisplay}{220F}
+\pdfglyphtounicode{summationtext}{2211}
+\pdfglyphtounicode{summationdisplay}{2211}
+\pdfglyphtounicode{integraltext}{222B}
+\pdfglyphtounicode{integraldisplay}{222B}
+\pdfglyphtounicode{uniontext}{22C3}
+\pdfglyphtounicode{uniondisplay}{22C3}
+\pdfglyphtounicode{intersectiontext}{22C2}
+\pdfglyphtounicode{intersectiondisplay}{22C2}
+\pdfglyphtounicode{coproducttext}{2210}
+\pdfglyphtounicode{coproductdisplay}{2210}
+\pdfglyphtounicode{bracketleftbig}{005B}
+\pdfglyphtounicode{bracketrightbig}{005D}
+\pdfglyphtounicode{bracketleftBig}{005B}
+\pdfglyphtounicode{bracketrightBig}{005D}
+\pdfglyphtounicode{braceleftbig}{007B}
+\pdfglyphtounicode{bracerightbig}{007D}
+\pdfglyphtounicode{braceleftBig}{007B}
+\pdfglyphtounicode{bracerightBig}{007D}
+\pdfglyphtounicode{parenleftbigg}{0028}
+\pdfglyphtounicode{parenrightbigg}{0029}
+\pdfglyphtounicode{parenleftBigg}{0028}
+\pdfglyphtounicode{parenrightBigg}{0029}
+\pdfglyphtounicode{vextendsingle}{007C}
+\pdfglyphtounicode{vextenddouble}{2016}
+\pdfglyphtounicode{radicalbig}{221A}
+\pdfglyphtounicode{radicalBig}{221A}
+\pdfglyphtounicode{radicalbigg}{221A}
+\pdfglyphtounicode{radicalBigg}{221A}
+\pdfglyphtounicode{braceleftbigg}{007B}
+\pdfglyphtounicode{braceleftBigg}{007B}
+\pdfglyphtounicode{bracerightbigg}{007D}
+\pdfglyphtounicode{bracerightBigg}{007D}
+\pdfglyphtounicode{bracketleftbigg}{005B}
+\pdfglyphtounicode{bracketleftBigg}{005B}
+\pdfglyphtounicode{bracketrightbigg}{005D}
+\pdfglyphtounicode{bracketrightBigg}{005D}
+\pdfglyphtounicode{angbracketleftbig}{27E8}
+\pdfglyphtounicode{angbracketleftBig}{27E8}
+\pdfglyphtounicode{angbracketleftbigg}{27E8}
+\pdfglyphtounicode{angbracketleftBigg}{27E8}
+\pdfglyphtounicode{angbracketrightbig}{27E9}
+\pdfglyphtounicode{angbracketrightBig}{27E9}
+\pdfglyphtounicode{angbracketrightbigg}{27E9}
+\pdfglyphtounicode{angbracketrightBigg}{27E9}
+\pdfglyphtounicode{floorleftbig}{230A}
+\pdfglyphtounicode{floorleftBig}{230A}
+\pdfglyphtounicode{floorleftbigg}{230A}
+\pdfglyphtounicode{floorleftBigg}{230A}
+\pdfglyphtounicode{floorrightbig}{230B}
+\pdfglyphtounicode{floorrightBig}{230B}
+\pdfglyphtounicode{floorrightbigg}{230B}
+\pdfglyphtounicode{floorrightBigg}{230B}
+\pdfglyphtounicode{ceilingleftbig}{2308}
+\pdfglyphtounicode{ceilingleftBig}{2308}
+\pdfglyphtounicode{ceilingleftbigg}{2308}
+\pdfglyphtounicode{ceilingleftBigg}{2308}
+\pdfglyphtounicode{ceilingrightbig}{2309}
+\pdfglyphtounicode{ceilingrightBig}{2309}
+\pdfglyphtounicode{ceilingrightbigg}{2309}
+\pdfglyphtounicode{ceilingrightBigg}{2309}
+\pdfglyphtounicode{hatwide}{005E}
+\pdfglyphtounicode{hatwider}{005E}
+\pdfglyphtounicode{hatwidest}{005E}
+\pdfglyphtounicode{mapsto}{21A6}
+\pdfgentounicode=1
+\fi
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks,hyperfootnotes=false]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\RP}{\mathbb{RP}^1}
+\newcommand{\G}{\mathcal G}
+\newcommand{\M}{\mathcal M}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\Rr}{\mathcal R}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\ab}[1]{\lvert#1\rvert}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\dist}{dist}
+\setlength{\emergencystretch}{1.6em}
+\title{A H\"older exponent of one hundredth for the barycentric density}
+\author{Joshua Paik\thanks{Independent researcher.}\and Yitzchak Shmalo\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Research done in partnership with Axia (BRAG Research Partnership).}}
+\date{December 2026}
+\begin{document}
+\raggedbottom
+\maketitle
+\begin{abstract}
+In a flat triangle normalized to have extreme vertices at zero and one, where does the third vertex tend to lie under random barycentric subdivision? We prove that the stationary law has an everywhere positive density with H\"older exponent $1/100$, including at the ends of the folded interval. The corresponding marked density varies real analytically in the six probabilities near the uniform law. The proof counts near tangencies of integral projective maps and estimates two exponential moments. We average a reverse decoding probability over all words for each map. The two moments reduce to four inequalities for positive interpolants, verified by integer arithmetic.
+\end{abstract}
+
+\noindent\textit{2020 Mathematics Subject Classification.} 37H15, 60J05, 37C30.
+
+\section{The marked and folded walks}\label{sec:walk}
+\leavevmode\phantomsection\label{nt:34}Place three labelled points at $0,1,t$ on the line. The child flag consisting of the vertex $0$, the midpoint $1/2$ and the barycentre $(1+t)/3$ has third coordinate $B(t)=2(1+t)/3$ after rescaling. Relabelling before the step replaces $t$ by one of its six cross-ratio transforms. Write $K$ for the group generated by $J(t)=1-t$ and $S(t)=1/t$ on the real projective line $\RP=\mathbb R\cup\{\infty\}$. Thus a step is $BA$, with $A\in K$. Products act from the rightmost factor first.
+\leavevmode\phantomsection\label{nt:35}Each orbit of $K$ meets $[0,1/2]$ in a single point. Write $\pi_K$ for this folding. If the markings are independent and uniform, the distribution of $\pi_K BA(t)$ depends only on $\pi_K(t)$. This is the flat chain studied by Diaconis and Miclo \cite{DM}. For unequal probabilities we consider the image of the marked stationary law under $\pi_K$.
+
+\leavevmode\phantomsection\label{nt:37}We use homogeneous coordinates $[u:v]$ with $t=u/v$ and the inner product whose quadratic form is $Q(u,v)=u^2-uv+v^2$. Write $\ab{\cdot}$ for its norm on vectors and for absolute value on scalars. Markings are isometries. An angle $x\in\mathbb R/\pi\mathbb Z$ identifies a line with a unit representative $v_x$, up to sign. Write $\dd m(x)=\dd x/\pi$ for angular probability and $\delta(x,y)=\ab{\sin(x-y)}$ for the sine distance between lines $x,y$.
+
+\leavevmode\phantomsection\label{nt:39}Let $w=(w_A)_{A\in K}$ be the probability vector of an independent marking at every step. For $0<\alpha<1$ we write $C^\alpha$ for functions with finite supremum norm and finite H\"older seminorm of order $\alpha$, using the sum of the two as norm.
+\begin{theorem}\label{thm:main}
+Suppose $\max_A6w_A\le 1.00025$. The marked walk has a unique stationary probability. Its density with respect to $m$ is strictly positive and belongs to $C^{1/100}$. From every smooth probability density the iterates converge to it exponentially in this norm. On the relative interior of the indicated set of weights, this density is a real analytic function of the weights with values in $C^{1/100}$. The same conclusions on regularity, positivity and parameter dependence hold for the folded density with respect to ordinary length on the closed interval $[0,1/2]$.
+\end{theorem}
+
+\leavevmode\phantomsection\label{nt:44}For example, if $\rho$ is the folded density and $I$ is any subinterval of length $h$ containing $z$, then
+\[
+  \int_I \rho(t)\dd t=h\rho(z)+O(h^{1+1/100}).
+\]
+\leavevmode\phantomsection\label{nt:48}Here and below $O$ and $\ll$ indicate an absolute bound up to a constant, with permitted dependences in subscripts. The estimate is uniform in $I,z$. Positivity on the closed interval makes the relative error $O(h^{1/100})$. Our argument gives no useful numerical constant for this error.
+Absolute continuity was proved in \cite{PS}. The earlier exponent for uniform markings was $10^{-7}$ \cite{H}. The dependence of the density on the weights was already known to be analytic in a fractional Sobolev space near the uniform law \cite{V}. Here the target space for that dependence is $C^{1/100}$. The improvement in the exponent comes from keeping the full probability of each map, including collisions of distinct words. The exponent results from a gain of $1/20$ of a derivative in $L^{25}$ and the loss of $1/25$ in passage to a uniform estimate.
+
+\section{Two moment bounds for groups of maps}\label{sec:groups}
+\leavevmode\phantomsection\label{nt:52}For a real invertible matrix $M$ and a line $X=[v]$ with nonzero vector representative $v$, its absolute angular derivative is
+\[
+ D_M(X)=\ab{\det M}\,\frac{Q(v)}{Q(Mv)}.
+\]
+\leavevmode\phantomsection\label{nt:56}This follows by taking the area of a vector and its derivative in an oriented orthonormal basis. In expressions for lengths and operator norms $\norm{\cdot}$ we normalize the matrix by dividing by $\sqrt{\ab{\det M}}$. For an integral representative we also need the \emph{primitive determinant} $D$, the absolute determinant after division of all entries by their greatest common divisor.
+
+\leavevmode\phantomsection\label{nt:58}Conjugation by $B$ takes $AB$ to $BA$. We first work with $AB$, using integral representatives of markings of determinant $\pm1$ and
+\[
+ B=\begin{pmatrix}2&2\\0&3\end{pmatrix},\qquad
+ g=A_1 B\cdots A_n B,\qquad
+ T_w f(x)=\sum_{A\in K}w_A D_{(AB)^{-1}}(x)f((AB)^{-1}x).
+\]
+\leavevmode\phantomsection\label{nt:64}Write $T$ for the operator at uniform weights. For each distinct projective map $g$ let $p_g$ be the number of its words divided by $6^n$. The squared singular values of normalized $B$ are $(4\pm\sqrt7)/3$ by direct calculation in the $Q$ metric. Thus $\norm{g}^2\le e^{0.8n}$. All logarithms are natural.
+\leavevmode\phantomsection\label{nt:65}Group the maps by their signed primitive determinant and dyadic ranges $R\le\norm{g}<2R$, $u\le p_g<2u$. Here $R\ge1$ and $u$ are powers of two. There are polynomially many groups in $n$, since $6^{-n}\le p_g\le1$ and all prime factors of $D$ are two or three.
+\leavevmode\phantomsection\label{nt:66}For a group $\G$ denote its contributions to $T^n$ and $T_w^n$ by $T_{\G}$ and $T_{w,\G}$. Its pointwise density bound is
+\[
+ b_{\G}=\norm{T_{\G}1}_\infty
+  =\sup_x\sum_{g\in\G}p_g D_{g^{-1}}(x).
+\]
+
+\begin{proposition}\label{prop:group}
+\leavevmode\phantomsection\label{nt:73}Set $L_1=0.951$, $L_2=1.02485$. Uniformly in the groups,
+\begin{equation}\label{eq:two}
+ uR^{5/2} b_{\G}^{23}\ll L_1^{23n},\qquad
+ u^2D^2R^{15/2} b_{\G}^{23}\ll L_2^{23n}.
+\end{equation}
+\end{proposition}
+\leavevmode\phantomsection\label{nt:79}The proof occupies Sections~\ref{sec:reverse}--\ref{sec:integer}. To see why the rates work together, put $\tau=1.146$. The strict inequalities
+\begin{equation}\label{eq:margin}
+ e^\tau L_1^{23}<e^{-0.008},\qquad e^{-\tau/2}L_2^{23}<e^{-0.008}
+\end{equation}
+allow the same product length in the two estimates. Section~\ref{sec:integer} gives exact checks of these margins.
+\section{A band estimate at every image length}\label{sec:band}
+\leavevmode\phantomsection\label{nt:85}Choose a smooth function $\psi$ supported in $1/2\le\ab{t}\le2$. On the angular circle let $P_N$ multiply mode $e^{2ijx}$ by $\psi(j/N)$, where $i^2=-1$ and $j$ ranges over the integers. Let $N$ be large and take $n=\lfloor(\log N)/\tau\rfloor$. We use $L^p=L^p(m)$ with norm $\norm{\cdot}_p$, and write $p\to p$ on an operator norm for its action on that space.
+
+\begin{lemma}\label{lem:band}
+\leavevmode\phantomsection\label{nt:88}For every $\zeta>0$,
+\begin{equation}\label{eq:band}
+ \norm{P_N T_{\G}}_{2\to2}^{\,2}
+ \ll_{\zeta,\psi}e^{\zeta n}
+ \left(uN+u^2DR^3\sqrt N+u^2D^2R^5/\sqrt N\right).
+\end{equation}
+The bound holds if each $p_g$ in this sum is replaced by a complex coefficient of magnitude at most $p_g$.
+\end{lemma}
+
+\leavevmode\phantomsection\label{nt:97}For the proof, choose a smooth dyadic partition of unity in the length $\ab{gv_x}$, with pieces $a_{g,Z}(x)=\chi(\ab{gv_x}^2/Z^2)$ supported where $Z/2\le\ab{gv_x}\le 2Z$. The $O(1+n)$ scales lie between constant multiples of $1/R$ and $R$. Apply the $g$ pushforward to $a_{g,Z} f$ and sum the operator norms over $Z$. This polynomial cost will be absorbed in \eqref{eq:band}.
+\leavevmode\phantomsection\label{nt:98}For fixed $Z$, the row of the operator in Fourier mode $j$ integrates against the sum of the functions $a_{g,Z}(x)e^{-2ijgx}$ with the indicated coefficients and factor $\psi(j/N)$. The Jacobian has cancelled in this change of variables. The squared Hilbert--Schmidt norm, namely the sum of the squared $L^2$ norms of these rows, thus involves pairs of maps $g,f$ and the integrals
+\[
+ I(g,f)=\sum_j\ab{\psi(j/N)}^2\int a_{g,Z}a_{f,Z} e^{2ij\Phi(x)}\dd m(x),
+ \qquad \Phi(x)=gx-fx
+\]
+\leavevmode\phantomsection\label{nt:103}in angular lifts. On the diagonal we pay $O(uN)$ since $\sum p_g^2\le2u$. Off the diagonal put
+\[
+ k=g^{-1}f,\qquad \beta=\min_{\sigma=\pm1}\norm{k-\sigma I},\qquad
+ L=\frac{N}{RZ},\quad H=N^\eta,\quad U=\frac{H}{Z^2\sqrt L}.
+\]
+Here differences of matrices use the ordinary operator norm of the displayed difference, with $k$ already normalized. Take $\eta>0$ sufficiently small so $H/\sqrt L$ tends to zero uniformly, possible since $R^2\le e^{0.8n}$ and $\tau>0.8$.
+
+\leavevmode\phantomsection\label{nt:110}Up to $O_b(N^{-b})$ for every fixed $b>0$, only the region
+\begin{equation}\label{eq:loc}
+ \dist(\Phi,\pi\mathbb Z)\le H/N,\qquad \ab{\Phi'}\le 2U
+\end{equation}
+\leavevmode\phantomsection\label{nt:114}contributes. Indeed, derivatives of order $r$ of either amplitude are $O_r((R/Z)^r)$ there and on its support. Those of $\Phi'$ on the common support are $O_r(Z^{-2}(R/Z)^r)$ by the angular derivative formula. Smoothly isolate $\ab{\Phi'}\ge U$ with a cutoff in $\Phi'/U$ equal to one above $2U$ in magnitude.
+\leavevmode\phantomsection\label{nt:115}On this part the differentiated amplitude and reciprocal phase derivative cost at most a constant times $V^r$ and $U^{-1}V^r$, respectively, with $V=(R/Z)\sqrt L/H$. Each integration by parts gives a factor $O(V/(NU))=O(H^{-2})$. Take enough integrations to sum over the frequencies.
+In the remainder, sum the Fourier kernel first. Repeated finite differences in $j$ give the bound $O_b(N(1+N\dist(\Phi,\pi\mathbb Z))^{-b})$. Taking $b$ large proves the other restriction in \eqref{eq:loc}.
+
+\section{Counting near tangencies}\label{sec:tangencies}
+\leavevmode\phantomsection\label{nt:119}At a point of \eqref{eq:loc}, write $k=\left(\begin{smallmatrix}a&b'\\d&e'\end{smallmatrix}\right)$ in the oriented orthonormal basis $(v_x,v'_x)$. Taking determinants before and after applying $g$ gives
+\begin{equation}\label{eq:d}
+ \ab{d}=\ab{\det(v_x,kv_x)}
+ =\ab{gv_x}\ab{fv_x}\ab{\sin\Phi}
+ \ll HZ^2/N=(Z/R)H/L .
+\end{equation}
+The determinants have equal sign. Hence $\ab{fv_x}^2/\ab{gv_x}^2=1+O(UZ^2)$. Since $fv_x=a g v_x+d g v'_x$,
+\[
+ \ab{\ab{a}-1}\ll H/\sqrt L+\ab d R/Z\ll H/\sqrt L .
+\]
+\leavevmode\phantomsection\label{nt:129}The projection of $fv'_x$ onto $fv_x$ is a multiple of $fv_x$ with coefficient $O(R/Z)$ and its perpendicular remainder has length $1/\ab{fv_x}$. Applying $g^{-1}$ and using the first column estimate gives $\ab{b'}+\ab{e'}\ll R/Z$. For $\sigma$ the sign of $a$, the identity $\det k=1$ yields
+\begin{equation}\label{eq:trace}
+ \beta\ll R/Z,\qquad
+ \ab{\tr k-2\sigma}=\ab{\frac{(a-\sigma)^2+b'd}{a}}\ll H^2/L.
+\end{equation}
+
+\leavevmode\phantomsection\label{nt:135}The function $\det(v_x,kv_x)$ is a constant plus a linear combination of $\cos(2x)$ and $\sin(2x)$. Its coefficient sum in absolute value is bounded below by a fixed multiple of $\beta$. Indeed, write $k=\lambda I+Z_0$ with $\tr Z_0=0$. The coefficient map on the traceless space is injective and $\lambda^2+\det Z_0=1$ implies $\min_{\sigma=\pm1}\ab{\lambda-\sigma}\le\norm{Z_0}$.
+\leavevmode\phantomsection\label{nt:136}If the oscillating amplitude is less than half the absolute constant term, a nonempty sublevel in \eqref{eq:d} already requires $HZ^2/N$ to dominate a constant multiple of $\beta$. Otherwise rotate the two oscillating terms into one cosine. The worst sublevel length for cosine within an interval of width $\varepsilon$ is $O(\sqrt{\varepsilon})$, by integrating $1/\sqrt{1-t^2}$. The measure allowed by \eqref{eq:d} is thus $O(\sqrt{HZ^2/(N\beta)})$. With the kernel bounded by $O(N)$ the localized contribution to $\ab{I(g,f)}$ is $O(\sqrt{NH}\,Z/\sqrt{\beta})$.
+
+\leavevmode\phantomsection\label{nt:138}Use the lattice count of \cite[Lemma~6]{PS}, proved again in Section~\ref{sec:lattice}. For $\beta\in(a_0/2,a_0]$ the number of ordered pairs satisfying \eqref{eq:trace} is at most
+\[
+ C_\epsilon (D(1+a_0))^\epsilon D R^2 a_0
+ \left(1+D H^2 R Z/N\right).
+\]
+Indeed the two primitive representatives have the same signed determinant and norms at most $2\sqrt{D} R$ before normalization. Their relative matrix equals $k$ up to sign. The sum of $\sqrt{a_0}$ over the dyadic ranges $a_0\ll R/Z$ is $O(\sqrt{R/Z})$. The resulting pair contribution before weights, allowing arbitrarily small exponential loss, is bounded by
+\[
+ D R^2\sqrt{N R Z}\left(1+D R Z/N\right)
+ \ll D R^3\sqrt N+D^2R^5/\sqrt N .
+\]
+Multiply by $4u^2$ and include the diagonal. Since $D\le6^n$, one may choose $\epsilon$ and $\eta$ small enough to absorb every loss into $e^{\zeta n}$. The rapidly decreasing errors sum with bounded total absolute pair weight. This proves Lemma~\ref{lem:band}.
+
+\section{The input scale and the gain on a band}\label{sec:interpolate}
+\leavevmode\phantomsection\label{nt:151}We prove Theorem~\ref{thm:main} assuming Proposition~\ref{prop:group}. By the binary reading in Section~\ref{sec:decoder}, $p_g\le3^{-n}$. In \eqref{eq:band} the square of the middle summand divided by the product of the outer two equals
+\[
+ uR\sqrt{N}\ll\exp\big(n(-\log 3+0.4+\tau/2)\big)=o(1).
+\]
+\leavevmode\phantomsection\label{nt:155}Thus the arithmetic--geometric mean inequality absorbs the middle term. Allow complex $w_A$ with $\sum_Aw_A=1$ and $\max_A\ab{6w_A}\le1.00025$. Put $\ell=0.00025$. The absolute weight of any word is at most $6^{-n}e^{\ell n}$. Therefore the right side of \eqref{eq:band} acquires a factor $e^{2\ell n}$. The projected operator has supremum norm $O(e^{\ell n}b_{\G})$ because the smooth band kernel has uniformly bounded $L^1$ norm by the finite-difference bound.
+
+\leavevmode\phantomsection\label{nt:157}Riesz--Thorin interpolation between $2$ and $\infty$ now gives a gain at $p=25$. Put $s=1/20$ and $\lambda=ps=5/4$. Raising the interpolated estimate to the power $p$ gives
+\begin{align*}
+ R^{2\lambda}\norm{P_N T_{w,\G}}_{p\to p}^{p}
+ &\ll e^{(\zeta+p\ell)n}
+ \left(NuR^{5/2}+N^{-1/2}u^2D^2R^{15/2}\right)b_{\G}^{23}\\
+ &\ll e^{-0.00125n}
+\end{align*}
+by \eqref{eq:two} and \eqref{eq:margin} with $\zeta=0.0005$. Here $N$ differs from $e^{\tau n}$ by a factor between one and $e^\tau$. In particular
+\begin{equation}\label{eq:interpolate}
+ \norm{P_N T_{w,\G}}_{p\to p}\ll e^{-0.00005n}R^{-2s}.
+\end{equation}
+
+\leavevmode\phantomsection\label{nt:169}For a smooth function $h$ of integral zero let $f_j=T_w^jh$ and $\omega=10^{-5}$. Choose a smooth dyadic Fourier partition of unity with one fixed low piece, indexed by $N=1$ for that piece and by powers of two thereafter. We claim that for a constant $C$ depending on finitely many smooth norms of $h$,
+\begin{equation}\label{eq:ind}
+ \norm{P_N f_j}_p\le C e^{-\omega j}N^{-s}\quad (j\ge0).
+\end{equation}
+\leavevmode\phantomsection\label{nt:173}The next section supplies this estimate independently for any fixed finite set of low bands. Induct on $j$, simultaneously for all bands. For $j\ge n$ use the inductive bound at time $j-n$ in each group, splitting the input by a smooth low pass at
+\[
+ M=NR^{-2}e^{-0.0002 n}.
+\]
+This scale tends to infinity uniformly in the groups. Summing the dyadic tail above a constant multiple of $M$ bounds the high input in $L^p$ by $O(Ce^{-\omega(j-n)}M^{-s})$. Apply \eqref{eq:interpolate}. Relative to the right side of \eqref{eq:ind}, the cost per group is
+\[
+ O\big(\exp(n(\omega+0.0002s-0.00005))\big)
+ =O(e^{-0.00003n}).
+\]
+
+\leavevmode\phantomsection\label{nt:183}For the low input, sum \eqref{eq:ind} over the input bands and differentiate the low-pass kernel. Its output derivatives of integer order $i\ge0$ are bounded in supremum norm by $O_i(Ce^{-\omega(j-n)}M^{i+1})$. For $i\ge1$ the inverse angular map has derivatives of order $i$ bounded by $O_i(R^{2i})$. In fact its first derivative has magnitude $\ab{g^{-1}v_x}^{-2}$ with $\ab{g^{-1}v_x}\ge1/(2R)$, and each further derivative costs $O_i(R^2)$.
+\leavevmode\phantomsection\label{nt:184}Apply the chain and product rules to the pushforward including its Jacobian. The multiplier obtained by dividing the band symbol by $(2\mathrm i k)^r$, where $\mathrm i^2=-1$ and $k$ is the frequency, has kernel of $L^1$ norm $O_r(N^{-r})$. Thus the low input contributes
+\[
+ O_r\big(Ce^{-\omega(j-n)+\ell n}N^{-r}(MR^2)^{r+1}\big).
+\]
+With $r=10000$ this is $o(Ce^{-\omega j}N^{-s})$, since $\tau(1+s)+\omega+\ell<0.0002(r+1)$. Both high and low estimates withstand summing over polynomially many groups.
+If $j<n$, differentiate the pushforwards of $h$ to order four directly. The result is $O_h(e^{(4+\ell)j}N^{-4})$ using $\norm{g}^2\le e^{0.8j}$ for products of length $j$. This suffices because $4+\ell+\omega<(4-s)\tau$. First fix a high-frequency threshold so that the combined inductive cost is less than one. Then take $C$ large enough for all remaining bands and the direct smooth bound. This closes the induction subject to the low-mode estimate.
+
+\section{Low modes and the stationary law}\label{sec:stationary}
+\leavevmode\phantomsection\label{nt:192}Under uniform markings split $K$ into the two triples that differ by rotations. At a fixed unit vector $v$, the three values of $\ab{BA v}^2$ in each triple are $(4+\sqrt7\cos(t+2j\pi/3))/3$, $0\le j<3$, for an angle $t$ depending on the triple and vector. Their product is at least $(172-7\sqrt7)/108>e^{0.33}$. Hence $\log\ab{BA v}^2$ has mean at least $0.11$ and lies in $[-0.8,0.8]$.
+\leavevmode\phantomsection\label{nt:193}For a bounded random variable the second derivative of its log moment generating function is the variance under exponential tilting. This is at most one quarter of the squared range, by measuring from the midpoint. Taylor's formula thus gives the exponential bound of \cite{Hoeffding}. At parameter $-1/4$ uniform expectation $\E$ satisfies
+\[
+ \E\ab{BA v}^{-1/2}
+ \le\exp\left(-0.11/4+\frac{(1.6/4)^2}{8}\right)=e^{-0.0075}.
+\]
+The determinant identity for two normalized input vectors and Cauchy--Schwarz imply
+\[
+ \E\,\delta(BAx,BAy)^{1/4}\le e^{-0.0075}\delta(x,y)^{1/4}.
+\]
+\leavevmode\phantomsection\label{nt:202}Iterating and conjugating gives the corresponding bound up to a fixed factor for products of $AB$. For complex weights use the factor $e^{\ell j}$ from absolute word weights. Subtract a fixed starting value from each Fourier test pulled back along each word, possible since $\int h\dd m=0$. The inequality $\ab{e^{2\mathrm i k x}-e^{2\mathrm i k y}}\ll\ab{k}^{1/4}\delta(x,y)^{1/4}$ gives
+\[
+ \ab{\hat f_j(k)}\ll_h\ab{k}^{1/4}e^{-(0.0075-\ell)j}.
+\]
+This proves the required bound on each fixed low band, including zero frequency.
+
+\leavevmode\phantomsection\label{nt:208}Bernstein's inequality on each band changes \eqref{eq:ind} to a supremum bound $O(C e^{-\omega j}N^{-1/100})$, since $s-1/p=1/100$. For differences at angular distance $d$, multiply by $O(\min(1,Nd))$, using the derivative estimate on a slightly wider band. Summing the two geometric series on either side of $N=1/d$ yields the claimed H\"older exponent without a logarithm.
+
+The constants are uniform for bounded sets of smooth mean-zero inputs. Apply the estimate to $h=T_w1-1$. The series
+\[
+  1+\sum_{j\ge0}T_w^j(T_w1-1)
+\]
+converges exponentially in $C^{1/100}$ to a fixed point since the operator is bounded on that space. Each summand is polynomial in five free weights. Uniform convergence gives holomorphy in the relative interior of the complex domain. At real probability weights the limit is nonnegative and integrates to one. Apply the estimate to any smooth initial density minus one to get the same convergence. The preceding coupling of Fourier tests compares any two stationary probabilities, proving uniqueness without assuming a density.
+
+\leavevmode\phantomsection\label{nt:216}Conjugating gives the same conclusions for $BA$. The weight bound forces all six probabilities to be positive. The element $BJS$ is elliptic with squared trace divided by determinant equal to $8/3$. It is conjugate to an irrational rotation, since for $\theta/\pi$ rational the number $4\cos^2\theta$ is an algebraic integer. The nonempty open set where the stationary density is positive is forward invariant under $BJS$ by pointwise stationarity. Every backward orbit meets this set. Thus the density is everywhere positive, with positive minimum by compactness.
+On the interior of the folded interval the density is a sum over six inverse branches, weighted by their positive angular Jacobians in the affine coordinate. Each extends smoothly with nonzero derivative to either endpoint. The resulting bounded linear operation on densities preserves the H\"older estimate, analyticity in the weights and strict positivity, including the endpoint limits. This proves Theorem~\ref{thm:main} once the group estimates are established.
+
+\section{Reversing an integral product}\label{sec:reverse}
+\leavevmode\phantomsection\label{nt:220}To estimate the density at an output point we need a forward walk whose derivative records the inverse derivative. The projective involution
+\[
+ C(t)=\frac{1-2t}{2-t},\qquad
+ C_0=\begin{pmatrix}-2&1\\-1&2\end{pmatrix}
+\]
+\leavevmode\phantomsection\label{nt:225}has $Q(C_0v)=3Q(v)$. It normalizes $K$ and satisfies $CBC=B^{-1}$ projectively. These statements follow by multiplying the representatives for $J,S,B$ and using $C_0^2=3I$. Consequently
+\[
+ W=Cg^{-1}C=B A'_n\cdots B A'_1,\qquad A'_i=C A_i^{-1}C\in K .
+\]
+\leavevmode\phantomsection\label{nt:229}The new letters are again independent and uniform. We omit their primes from now on. We have $\norm{W}=\norm{g}$ and $D_W(Cx)=D_{g^{-1}}(x)$.
+
+\leavevmode\phantomsection\label{nt:231}For a matrix of integers, \emph{content} denotes the greatest common divisor of its four entries. Both raw products have absolute determinant $6^n$. Modulo three, $B$ has kernel the line $-1$ and image the line $\infty$. Every marking fixes $-1$ modulo three and permutes the three remaining lines $0,1,\infty$. Any product alternating these letters and $B$, containing at least one $B$, therefore has rank one modulo three. Its content can only be a power of two.
+\leavevmode\phantomsection\label{nt:232}The raw representative for $W$ is, up to sign, $C_0\operatorname{adj}(g)C_0/3$, where $\operatorname{adj}$ is the adjugate and the formula uses the raw $g$. This follows one letter at a time. Both outer matrices are invertible at two, and taking a two-by-two adjugate preserves content. It follows that $W$ and $g$ have the same primitive determinant.
+
+\section{A binary reading of the markings}\label{sec:decoder}
+\leavevmode\phantomsection\label{nt:235}Follow a real line $Z$ and a $2$-adic line $U$ along the successive steps $BA$ of $W$, starting from $Z_0,U_0$. To reduce a $2$-adic line modulo a power of two, use a pair with at least one odd coordinate, up to multiplication by an odd unit. Starting from integer columns one simply divides out all common factors of two. The labels modulo two are $0,1,\infty$.
+\leavevmode\phantomsection\label{nt:236}At one step set $V=AZ$, $Y=AU$, $j=A\infty$ and $\xi=BY\bmod 2$. We view $j$ as one of the same three literal labels before or after reduction. If the second coordinate of a primitive pair for $Y$ is even, the first coordinate of its $B$ image is twice an odd number and the second is even. Otherwise the second coordinate of the image is odd. Thus the step removes exactly one factor of two in the first case and none in the second.
+\leavevmode\phantomsection\label{nt:237}Record the change of log determinant after cancelling content in this column by
+\[
+ d=\log 6-(\log 4)\mathbf1_{\{Y\bmod2=\infty\}},
+ \qquad \Rr=B^{-1}JB,\quad \Rr(t)=-t-1/2.
+\]
+\leavevmode\phantomsection\label{nt:242}For $V=[u:v]$ define
+\[
+ L(V)=\frac{Q(-u-v/2,v)}{Q(u,v)},\qquad
+ b(0)=4,\quad b(1)=1/4,\quad b(\infty)=1.
+\]
+\leavevmode\phantomsection\label{nt:247}Set $f(Y,j)=2$ if $Y\bmod2=j$ and $5$ otherwise. The odds $\mathcal O$, decision probability $q$ and score $H$ are
+\begin{equation}\label{eq:odds}
+ \mathcal O=b(\xi)L(V)\frac{f(Y,j)}{f(\Rr Y,Jj)},\qquad
+ q=\frac{\mathcal O}{1+\mathcal O},\qquad H=\log(6q).
+\end{equation}
+The two eigenvalues of the relative quadratic form in $L$ are $(5\pm\sqrt{21})/2$. In particular $1/5\le L(V)\le5$ and $1/51\le q\le50/51$.
+
+\paragraph{Why there are two readings.}
+\leavevmode\phantomsection\label{nt:255}Given $W$, read $B^{-1}WB=A_nB\cdots A_1B$ from the left. At stage $i$ the true remainder $A_iB\cdots A_1 B$ has image $A_i\infty$ modulo three by Section~\ref{sec:reverse}. Primitive reduction leaves this image unchanged. Exactly two markings have that image, namely $A_i$ and $A_iJ$. At most $2^n$ words can give the product. This proves $p_g\le3^{-n}$.
+For $i\ge2$, remove the proposed leading factor $A_iB$. With the true choice the remaining product has image $j=A_{i-1}\infty$ modulo three. Applied to $B^{-1}Z_0,B^{-1}U_0$, it gives exactly the two lines $V,Y$ in step $i-1$. With the other choice the same remainder is multiplied on the left by $\Rr$. Its reduction modulo three is $J$. The four data now read $\Rr V,\Rr Y,Jj,J\xi$ since $B\Rr=JB$. The three factors of the odds all invert. In particular $L(\Rr V)L(V)=1$ and $b(J\xi)b(\xi)=1$. Thus the two probabilities sum to one. At a node with just one possible continuation the unused probability can be discarded.
+
+\section{Averaging over words with the same product}\label{sec:moments}
+\leavevmode\phantomsection\label{nt:259}For fixed $Z_0,U_0$ split the last decision, $i=1$, equally. Writing $q_i,H_i$ for the quantities in \eqref{eq:odds} along the true word, its assigned probability is
+\[
+ \frac12\prod_{i=1}^{n-1}q_i
+ =\frac12\,6^{-(n-1)}\exp\left(\sum_{i=1}^{n-1}H_i\right).
+\]
+\leavevmode\phantomsection\label{nt:264}These probabilities sum to at most one over the words of a fixed product. Write $\E_g$ for uniform averaging over its $6^np_g$ words. Since $e^{H_n}\le6$, multiplying by the final exponential factor and averaging gives, for any $a>0$,
+\begin{equation}\label{eq:jensen}
+ \E_g e^{\sum_iH_i}\le 2/p_g,\qquad
+ \E_g e^{-(a/23)\sum_iH_i}\ge(p_g/2)^{a/23}.
+\end{equation}
+For the second inequality apply Jensen's inequality to the decreasing convex function with value $x^{-a/23}$ at $x>0$. This step allows the scores along a word to be dependent.
+
+\leavevmode\phantomsection\label{nt:271}One of the two coordinate columns $U_0$ satisfies $\sum_i d_i=\log D$, where $d_i$ is the score $d$ at step $i$. Indeed a column attains the minimum valuation of the four entries at two, and each power of two removed from that column reduces the effective determinant by a factor of four. For the real input $Z_0$ use one of two fixed orthogonal lines whose unit representative $v$ has $\ab{Wv}^2\ge\norm{W}^2/2$. Such a choice exists by summing the two squared lengths.
+\leavevmode\phantomsection\label{nt:272}For an additional real line $X$ driven by the same steps, write $r_X=\log D_{BA}(X)$ and likewise $r_Z$ at one step. Subscripts after a comma specify the step. Thus $-\sum_i r_{Z,i}=\log\ab{Wv}^2\ge2\log R-\log2$. Both input choices depend only on the map, so they work for every word of that map.
+
+\begin{lemma}\label{lem:mom}
+\leavevmode\phantomsection\label{nt:275}For row $\ell$ of the following table, with score multipliers $a,b,c$ and rate $L_\ell$, uniformly in the initial lines,
+\begin{equation}\label{eq:exp}
+ \E\exp\left(\sum_{i=1}^n
+ \left(r_{X,i}+\frac{-aH_i+bd_i-cr_{Z,i}}{23}\right)\right)\ll L_\ell^n.
+\end{equation}
+\begin{center}
+\begin{tabular}{ccccc}
+\toprule
+$\ell$ & $a$ & $b$ & $c$ & $L_\ell$\\
+\midrule
+1 & 1 & 0 & $5/4$ & $0.951$\\
+2 & 2 & 2 & $15/4$ & $1.02485$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{lemma}
+
+Sum \eqref{eq:exp} over the four possible companion inputs. For a product $g\in\G$ retain its selected pair and apply \eqref{eq:jensen}. The contribution is at least a constant times
+\[
+ p_g D_W(X)\,u^{a/23}D^{b/23}R^{2c/23},
+\]
+where $X$ is the initial test line. Take $X=Cx$, so the derivative here is $D_{g^{-1}}(x)$. Sum over $g$, take the supremum over $X$ and raise to the power $23$. This gives precisely Proposition~\ref{prop:group}. It remains to prove Lemma~\ref{lem:mom}.
+
+\section{Extending a diagonal estimate to all directions}\label{sec:diagonal}
+\leavevmode\phantomsection\label{nt:299}Add a marker $m\in\{0,1,\infty\}$ to the state and put $j=Am$ in \eqref{eq:odds}. Start at $m=\infty$ and reset it to $\infty$ after each step. When changing coordinates by a marking we move the marker along with all three lines. Write $F'$ for $F(BA X,BA Z,BA U,\infty)$.
+\leavevmode\phantomsection\label{nt:300}Fix a row of Lemma~\ref{lem:mom}. Put $k=13a/10$ and $\Delta=(r_X+r_Z)/2$. Define
+\begin{align*}
+ \M F&=\frac16\sum_{A\in K}\exp\left(r_X+\frac{-aH+bd-cr_Z}{23}\right) F',\\
+ \LL F&=\frac16\sum_{A\in K}\exp\left(r_X+\frac{-aH+bd+cr_X-k\Delta}{23}\right) F'.
+\end{align*}
+Only $\M$ is iterated in \eqref{eq:exp}. Our finite calculation establishes the following assertion.
+\begin{lemma}\label{lem:tests}
+\leavevmode\phantomsection\label{nt:307}For each row there are positive continuous functions $F(X,Z,U,m)$ and $G(X,U,m)$ invariant under simultaneous changes by $K$, bounded above and bounded away from zero, with
+\begin{equation}\label{eq:tests}
+  \LL F<L_\ell F\quad\text{everywhere},\qquad
+  \M G<L_\ell G\quad\text{on }X=Z .
+\end{equation}
+In evaluating $\M G$ we extend $G$ independently of $Z$.
+\end{lemma}
+\leavevmode\phantomsection\label{nt:314}We give the verification in Sections~\ref{sec:tables}--\ref{sec:integer}. To deduce Lemma~\ref{lem:mom}, let $\sigma=\ab{\sin\angle(X,Z)}$ in the metric of $Q$ and set $\gamma=(2c-k)/23>0$. The sine at the next step is $\sigma e^\Delta$ by the determinant formula for area. As $-cr_Z+(2c-k)\Delta=cr_X-k\Delta$, we have
+\[
+ \M(\sigma^\gamma F)=\sigma^\gamma\LL F .
+\]
+\leavevmode\phantomsection\label{nt:318}This identity includes coincident lines, where both sides vanish. By uniform continuity the second inequality of \eqref{eq:tests} holds in a neighborhood of the diagonal. On its compact complement $\sigma^\gamma(L_\ell F-\LL F)$ has a positive minimum. Thus for a sufficiently large constant $C_*$,
+\[
+ V_*=G+C_*\sigma^\gamma F,\qquad \M V_*\le L_\ell V_* .
+\]
+By positivity $\M^n 1\le L_\ell^n V_*/\min G$. Starting at $m=\infty$ gives \eqref{eq:exp}. The tests use only finitely many residues of $U$, so the same majorant works for all lifts.
+
+\section{The four test functions}\label{sec:tables}
+\leavevmode\phantomsection\label{nt:325}Order the markings and record their positions around the projective circle by
+\[
+ (K_0,\dots,K_5)=(I,J,S,JS,SJ,SJS),\qquad
+ (h_0,\dots,h_5)=(0,5,3,2,4,1).
+\]
+\leavevmode\phantomsection\label{nt:330}For the calculation we use the chamber obtained by applying $S$ to the original interval. Its coordinate $t$ here is the second homogeneous entry divided by the first. Fold $X$ by $K_i^{-1}$ into $[1:t]$, $0\le t\le1/2$, applying the same marking to $Z,U,m$. If the next $BA X$ folds by $K_j^{-1}$, the next marker in these coordinates is $K_j^{-1}\infty$. The endpoint stabilizers are generated by $J$ and $SJS$, respectively. At each endpoint the verification checks agreement under its stabilizer acting also on the remaining variables. A simultaneous marking of the inputs permutes the sum over $A$.
+
+\leavevmode\phantomsection\label{nt:332}For $F$ divide the $t$ interval into 80 equal parts. Write the second line as $Z=K_i[1:v]$, $0\le v\le1/2$, with 20 equal parts in $v$. At $v=j/40$ the cyclic knot number modulo 120 is
+\[
+ \begin{cases}
+ 20h_i+j &\text{if } h_i\text{ is even},\\
+ 20(h_i+1)-j &\text{if }h_i\text{ is odd}.
+ \end{cases}
+\]
+\leavevmode\phantomsection\label{nt:339}Adjacent sectors share endpoints. Use bilinear interpolation in $(t,v)$ and, for $G$, linear interpolation on 160 equal parts in $t$. Use all three markers. Each function depends on $U$ modulo 16, with representatives $(i,1)$ for $0\le i<16$ and $(1,2i)$ for $0\le i<8$. Each has two lifts modulo 32.
+\leavevmode\phantomsection\label{nt:340}A given lift determines the next residue after $BA$ since at most one factor of two is removed. Test the two lifts separately. For $Y=[x:y]$ use $(-2x-y,2y)$ for $\Rr Y$. The determinant bounds its common power of two by four, so reduction modulo eight suffices to find its label modulo two.
+
+\paragraph{Construction.}
+Start with ones at all knots. For each test iterate the corresponding operator in \eqref{eq:tests}, taking the larger of the two lift values after averaging the six terms. Interpolate the preceding table at the target points and normalize each round by its first entry. After 76 rounds symmetrize along the reflection axes and round first to multiples of $10^{-8}$, then to multiples of $2^{-26}$. Each row gives tables of sizes $81\cdot120\cdot72$ and $161\cdot72$. The argument uses only the verified inequalities for the resulting integers.
+
+\section{Curvature inside a cell}\label{sec:curvature}
+\leavevmode\phantomsection\label{nt:346}Hold the discrete inputs fixed. Subdivide so that the source interpolant and each target stay in single pieces. Write $J_X=D_{BA}(X)$ and $J_Z=D_{BA}(Z)$. The coefficient in $\LL$ is
+\begin{equation}\label{eq:coefficient}
+ W_A=\tfrac16 J_X^{1+(c-k/2)/23}J_Z^{-k/46}
+       \left(e^{bd}(6q)^{-a}\right)^{1/23}.
+\end{equation}
+For $\M$ on the diagonal replace both Jacobian factors together by $J_X^{1-c/23}$.
+
+\paragraph{Total coefficient.}
+In each rotational triple the sum of the pairwise products of squared stretches is $19/4$ by the cosine formula of Section~\ref{sec:stationary}. Dividing by the product gives the sum of the three Jacobians. Hence their mean is below $9/8$. The Jacobians and their reciprocals are at most $2.22$, $e^d\le6$, $b\le a$ and $q\ge1/51$. For either test the sum of the coefficients is bounded by
+\[
+ \tfrac98 (2.22)^{3.75/23}51^{2/23}<2.
+\]
+
+\paragraph{Logarithmic derivatives.}
+\leavevmode\phantomsection\label{nt:360}Let $A_*$ be the larger squared singular value of a determinant-normalized matrix $M$ in the metric of $Q$. Differentiating $\log(A_*\cos^2\theta+A_*^{-1}\sin^2\theta)$ bounds the absolute angular derivative of the log squared stretch by $A_*-1/A_*$. Angle and chart coordinate both have speed at most $2/\sqrt3$ relative to each other.
+\leavevmode\phantomsection\label{nt:361}For the chart vector $u=(1,t)$ the second derivative of $\log(Q(Mu)/Q(u))$ has absolute value at most $2(A_*^2+1)4/3$. Indeed, identify the metric plane with $\mathbb C$. For an affine nonvanishing complex function $z$ the second derivative of $\log\ab{z}^2$ is bounded in magnitude by $2\ab{z'/z}^2$. Apply this with $Mu,u$, using $Q(u)\ge3/4$.
+Consequently the first two derivatives of the log Jacobian are bounded by $2.1,16$ in absolute value. For $\log L(V)$ the bounds are $5.6,70$, using the relative eigenvalues from Section~\ref{sec:decoder}. These estimates use $A_*<2.22$ and $A_*<5$, respectively. From \eqref{eq:odds} the bounds for $\log q$ are $5.6$ and $70+5.6^2/4$. Substitution in \eqref{eq:coefficient} gives the following bounds on the first and second derivatives of $\log W_A$.
+\[
+ (2.4,18)\ \text{in }t,\qquad(0.61,8)\ \text{in }v,\qquad
+ (3,24)\ \text{on the diagonal}.
+\]
+
+\section{From a finite mesh to whole cells}\label{sec:mesh}
+\leavevmode\phantomsection\label{nt:369}Each output coordinate on a smooth piece has speed at most $2.22\cdot4/3<3$ by change of angle. Its second derivative is at most 18 in magnitude. Indeed, the folded coordinate is $(c_0+d_0t)/(a_0+b_0t)$, and in each of the matrices $K_i^{-1}BAK_j$ the coefficient $\ab{b_0}$ is at most four. The denominator has magnitude at least $\sqrt{6(3/4)/2.22}$, since the output vector is proportional to $(1,t')$ with $Q(1,t')\le1$. The absolute second derivative is at most $2\cdot3\ab{b_0}/\ab{a_0+b_0t}$.
+
+\leavevmode\phantomsection\label{nt:371}The verifier checks that all knot values lie in $[0.9,1.4]$ with slopes at most $5/2$ in $t$ and 1 in $v$. For a pure derivative the other target coordinate stays fixed on the piece. If $d_1,d_2$ bound the first two derivatives of the log coefficient and $s_*$ bounds the relevant slope, the absolute second derivative of the sum is at most
+\[
+ 2\left((d_1^2+d_2)1.4+2d_1\cdot3s_*+18s_*\right).
+\]
+This gives bounds of 230 and 68 on the two axes for $\LL F$ and 275 for $\M G$ on the diagonal.
+
+\paragraph{Partition.}
+Take all source knots and all preimages of chart knots under the six maps $BA$, including fold boundaries. Right multiplication by a source marking permutes $K$, so this works in every source chart. A final marking permutes the output charts. Insert also the multiples of $1/512$ in $t$, $1/384$ in $v$ and $1/1024$ on the diagonal.
+
+\leavevmode\phantomsection\label{nt:380}The deviation of a twice differentiable function $f$ from its chord on an interval of length $h$ is at most $h^2\sup\ab{f''}/8$. Successive interpolation adds the two errors because each interpolation is a positive average. The right sides in \eqref{eq:tests} are already bilinear or linear. Thus an upper bound $\theta$ on the vertex ratios gives the following respective global bounds.
+\[
+ \theta+\frac{1}{0.9}\left(\frac{230}{8\cdot512^2}+\frac{68}{8\cdot384^2}\right),
+ \qquad
+ \theta+\frac{1}{0.9}\frac{275}{8\cdot1024^2}.
+\]
+At a fold the endpoint agreement in Section~\ref{sec:tables} permits either adjacent expression. These bounds hold up to the edges of every closed cell.
+
+\section{Integer evaluation and results}\label{sec:integer}
+\leavevmode\phantomsection\label{nt:389}Put $S_0=2^{26}$. For a fractional coordinate $r$ in an interpolation cell compute $w=\lfloor S_0r\rfloor$ by exact integer geometry. In units of $1/S_0$ the lower weights are $\max(0,S_0-w-1),w$ and the upper weights are $S_0-w,w+1$. Round each weighted sum in the direction of the bound. Positivity permits two successive interpolations. Use the lower convention for the denominator and the upper convention at every target.
+
+Bound the two positive factors in \eqref{eq:coefficient} separately. The powers of $J_X$ in the first factor are $118/115,509/460$ for the respective rows, or $87/92,77/92$ on the diagonal. Include division by six in this factor. The second factor raised to the power 460 equals the rational
+\[
+ J_Z^{-13a}e^{20bd}(6q)^{-20a}.
+\]
+\leavevmode\phantomsection\label{nt:395}On the diagonal its 23rd power is $e^{bd}(6q)^{-a}$. To certify an upper bound $m/S_0$ on $(x/y)^{1/d_0}/l$ verify $(ml)^{d_0}y\ge S_0^{d_0}x$ in integers. The initial guess cannot make an incorrect upper bound pass.
+
+The scaled factors are below $S_0/2$ and $2S_0$. Round upward after each multiplication. Interpolated targets stay below $2S_0$, the six scaled terms sum to less than $13S_0$, and the denominator of the ratio exceeds $S_0/2$. Thus all fixed-width products and sums, including the final scaled ratio numerator, are below $16S_0^2<2^{63}$. Geometry and root checks use arbitrary precision integers.
+\begin{center}
+\begin{tabular}{ccrrc}
+\toprule
+Row & Test & States & $S_0\theta$ & Global bound\\
+\midrule
+1 & $\LL F$ & 168,210,432 & 63,806,073 & $<0.950971$\\
+2 & $\LL F$ & 168,210,432 & 68,761,611 & $<1.024814$\\
+1 & $\M G$ & 196,272 & 63,226,037 & $<0.942179$\\
+2 & $\M G$ & 196,272 & 66,366,898 & $<0.988981$\\
+\bottomrule
+\end{tabular}
+\end{center}
+There are $676\cdot1728$ pairs of vertices counting chart endpoints with repetition, and $1363$ vertices on the diagonal. Each test covers three markers, 24 residues and both lifts. In the first two tests the displayed bounds leave margins of $0.000029$ and $0.000036$ against the rates $0.951$ and $1.02485$. All four inequalities are strict. This proves Lemma~\ref{lem:tests}.
+
+\paragraph{Reproduction.}
+Use Python 3.10 or later with NumPy. Copy the four scripts to one directory. In that directory run \texttt{python certify\_moments.py}. The verifier imports \texttt{moment\_tables.py}, constructs its tables, bounds their values and slopes, and checks \eqref{eq:margin} and all four tests. No external data are required.
+
+\section{The lattice count and checks on the decoder}\label{sec:lattice}
+\leavevmode\phantomsection\label{nt:416}We include the counting argument of \cite[Lemma~6]{PS}. Let $G,H$ be integral matrices with equal signed determinant of magnitude $D$ and norms at most $2\sqrt D R$, with $R\ge1$. Set $k=G^{-1}H$. The number of pairs with $0<\beta(k)\le a$ and $\min_{\sigma=\pm1}\ab{\tr k-2\sigma}\le v$ is
+\[
+ \ll_\varepsilon \big(D(1+a)\big)^\varepsilon D R^2 a(1+Dv).
+\]
+\leavevmode\phantomsection\label{nt:420}Write $k=M/q$ in lowest terms. Then $q$ divides $D$, $\det M=q^2$ and $M$ is primitive. Indeed a common divisor of the entries divides $q$ by the determinant. Since $M$ is integral and different from $\pm q I$, we have $qa$ bounded below by a positive constant. There are $O(1+qv)$ traces. One diagonal entry has $O(qa)$ choices and determines the other. The product of the off-diagonal entries is fixed. For nonzero product use the divisor bound, since each entry is $O(q(1+a))$. If the product vanishes the first diagonal entry satisfies a quadratic, leaving at most $O(qa)$ choices for the free entry, up to a factor of two.
+
+\leavevmode\phantomsection\label{nt:422}For fixed $M$ both rows of $G$ belong to the lattice $\Lambda$ of rows $z$ satisfying $zM=0\bmod q$. Smith normal form gives index $q$ since the invariant factors of $M$ are $1,q^2$. Write a longer row as $lz$ with $z$ primitive in $\Lambda$. Then $l$ divides $D/q$. Both rows have length at most $T_0=C\sqrt D R$ for an absolute constant $C$.
+Unoriented directions of such $z$ are separated by at least $ql^2/T_0^2$ in angle, since nonzero determinants in $\Lambda$ have magnitude at least $q$. The shorter row is fixed modulo integer multiples of $z$ by the signed determinant, so has at most $2l+1$ choices. This gives $O(l+T_0^2/(ql))=O(DR^2/q)$ possibilities for fixed $l$. They determine $H$. Sum over the divisors $l,q$, absorbing the divisor factors into the stated loss. This is the estimate used in Section~\ref{sec:tangencies}.
+
+\paragraph{Independent checks of the decisions.}
+The standard Python script \texttt{test\_moment\_decoder.py} reconstructs both decisions by cancellation in the given product. Through length five it compares 141,840 decisions with \eqref{eq:odds}. The 7,776 words of length five give 7,596 products, some with two words. The test checks the total assigned probability for each product and all four input pairs. The proof for arbitrary length is in Sections~\ref{sec:decoder} and~\ref{sec:moments}. The optional script \texttt{test\_moment\_samples.py} recomputes four near-extremal ratios with 64-digit arithmetic in all six markings.
+\section{Open problems} \begin{enumerate} \item What is the largest H\"older exponent of the stationary density for uniform markings? The two moment bounds give a lower bound for this exponent. They give no lower bound on the oscillation of the density at small scales. \item Which positive marking probabilities give a continuous density? The estimate in Section~\ref{sec:interpolate} charges the largest possible change of weight to every word. Averages within each group may allow a larger set of weights. \item Can one give a useful numerical bound for the relative error in the short interval estimate of Section~\ref{sec:walk}? The proof of positivity uses an irrational rotation and compactness. It gives no explicit lower bound here for the minimum of the density. \item Is there a proof of the two rate bounds using a small family of explicit test functions? The present proof controls the variation on each cell, but the values at the vertices still require a large integer calculation. \item Does exponential convergence in the stated norm hold for every initial density in the same space? The induction for times shorter than the chosen product length uses four derivatives of the initial density. That step has no direct analogue for general H\"older data. \end{enumerate} 
+\section*{Code and data availability}
+The source, paper and four Python files are available at \url{https://github.com/yspennstate/barycentric-density-one-hundredth}. All inputs to the finite verification are specified here. Sections~\ref{sec:integer} and~\ref{sec:lattice} give the commands and expected results. The research method is described in \cite{MathBrainRepo,MathBrainPaper,BrainFramework}.
+
+\section*{Acknowledgments}
+Multiple OpenAI Codex and Anthropic Claude agents working with Math Brain~\cite{MathBrainRepo,MathBrainPaper} in the Brain framework~\cite{BrainFramework} contributed to the mathematics, the programs and their verification. The lattice and tangency estimates build on \cite{PS}. The pointwise reverse weights and real companion come from the earlier work on continuity~\cite{H}. The present argument combines a residue at two with a partition by image length, averages the decoding score over all representations and uses two tests to handle the diagonal.
+
+\section*{Funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's
+Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by the Simons
+Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Heights Labs,
+by Convex Nexus Capital, by the Israel Science Foundation (grant number 2258/19 and ISF Grant 4101/25), and by Axia
+through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its
+education credits program (credit 530550103).
+
+\section*{Declaration of competing interest}
+Y.~Shmalo holds equity in Heights Labs and in Convex Nexus Capital and has a management role at Convex Nexus Capital.
+Both entities are included in the funding declaration above.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+This work is part of a project on AI systems working on open problems in mathematics directed by Y.~Shmalo with J.~Paik. OpenAI Codex agents proposed the argument for the improved exponent, wrote the verification programs and prepared the manuscript. Separate Claude sessions examined the argument and the correspondence between the formulas and implementations. Further Codex checks included a replay of the full integer verification and the independent decoder and sample tests. This is a computer-assisted proof. The finite estimates use integer and rational bounds, while the reduction to them is a mathematical argument given in the text. These checks do not constitute formal verification or external peer review.
+
+\begin{thebibliography}{MB2}
+\bibitem{DM} P.~Diaconis and L.~Miclo, On barycentric subdivision, \emph{Combin. Probab. Comput.} \textbf{20} (2011), 213--237. \href{https://doi.org/10.1017/S0963548310000441}{doi:10.1017/S0963548310000441}.
+\bibitem{Hoeffding} W.~Hoeffding, Probability inequalities for sums of bounded random variables, \emph{J. Amer. Statist. Assoc.} \textbf{58} (1963), 13--30. \href{https://doi.org/10.1080/01621459.1963.10500830}{doi:10.1080/01621459.1963.10500830}.
+\bibitem{PS} J.~Paik and Y.~Shmalo, The stationary density of barycentric subdivision, preprint (2026). \href{https://doi.org/10.5281/zenodo.25179479}{doi:10.5281/zenodo.25179479}.
+\bibitem{H} J.~Paik and Y.~Shmalo, H\"older continuity of the barycentric density for equal markings, preprint (2026). \href{https://doi.org/10.5281/zenodo.25304772}{doi:10.5281/zenodo.25304772}. \bibitem{V} J.~Paik and Y.~Shmalo, The stationary law of barycentric subdivision as the probabilities vary, preprint (2026). \href{https://doi.org/10.5281/zenodo.25177666}{doi:10.5281/zenodo.25177666}.
+\bibitem[MB1]{MathBrainRepo} Y.~Shmalo, \emph{Math Brain}, research method, 2026. \url{https://github.com/yspennstate/math-brain-public}
+\bibitem[MB2]{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: Shared, Auditable Memory for Multi-Agent Mathematical Research}, 2026. \href{https://doi.org/10.5281/zenodo.24156239}{doi:10.5281/zenodo.24156239}. \url{https://github.com/yspennstate/math-brain-public/tree/main/papers/math-brain-2026-10-24}
+\bibitem[BF]{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, research method, 2026. \url{https://github.com/yspennstate/brain-framework-public}
+\end{thebibliography}
+
+
+\clearpage
+\section*{Table of notation}\label{tab:notation}
+\noindent Entries follow the argument. The section number opens the section and the page number opens the passage defining the symbol. Where a symbol changes meaning, look for its entry in the relevant section.
+\par\smallskip
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.255\linewidth}>{\raggedright\arraybackslash}p{.53\linewidth}>{\raggedright\arraybackslash}p{.17\linewidth}@{}}
+\hline
+\textbf{Symbol} & \textbf{Meaning in this passage} & \textbf{Where defined} \\
+\hline
+\endfirsthead
+\multicolumn{3}{@{}l}{\textbf{Table of notation} (continued)}\\[3pt]
+\hline
+\textbf{Symbol} & \textbf{Meaning in this passage} & \textbf{Where defined} \\
+\hline
+\endhead
+\hline
+\endfoot
+$t$ & Affine coordinate of the marked third vertex. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:34]{p.\,\pageref*{nt:34}} \\[2pt]
+$B$ & Rescaling for one fixed child of the subdivision. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:34]{p.\,\pageref*{nt:34}} \\[2pt]
+$K,J,S$ & Six relabellings and their reflection and inversion generators. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:34]{p.\,\pageref*{nt:34}} \\[2pt]
+$\RP,\mathbb R,\infty$ & Real projective line, real numbers and the point at infinity. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:34]{p.\,\pageref*{nt:34}} \\[2pt]
+$A,BA$ & Choice of marking and one marked step. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:34]{p.\,\pageref*{nt:34}} \\[2pt]
+$\pi_K$ & Folding to the unique orbit representative in the half interval. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:35]{p.\,\pageref*{nt:35}} \\[2pt]
+$[u:v],Q$ & Homogeneous coordinates and the squared Euclidean length used here. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:37]{p.\,\pageref*{nt:37}} \\[2pt]
+$\ab{\cdot}$ & Length in this metric or absolute value of a scalar. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:37]{p.\,\pageref*{nt:37}} \\[2pt]
+$x,y,v_x$ & Angular coordinates of lines and a unit vector on the first line. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:37]{p.\,\pageref*{nt:37}} \\[2pt]
+$\pi,\mathbb Z$ & Half the angle period for vectors, and the integers. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:37]{p.\,\pageref*{nt:37}} \\[2pt]
+$m,\dd$ & Angular probability and measure differential. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:37]{p.\,\pageref*{nt:37}} \\[2pt]
+$\delta$ & Absolute sine of the angle between lines. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:37]{p.\,\pageref*{nt:37}} \\[2pt]
+$w,w_A$ & Vector of marking probabilities and the probability of the chosen marking. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:39]{p.\,\pageref*{nt:39}} \\[2pt]
+$\alpha,C^\alpha$ & Exponent and the space of H\"older continuous functions of that order. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:39]{p.\,\pageref*{nt:39}} \\[2pt]
+$C^{1/100}$ & Hölder space at the exponent proved here. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:39]{p.\,\pageref*{nt:39}} \\[2pt]
+$\rho,I,h,z$ & Folded density, interval, its length and a point in it. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:44]{p.\,\pageref*{nt:44}} \\[2pt]
+$O,\ll$ & Bounds up to a multiplicative constant. & \hyperref[sec:walk]{\S\,\ref*{sec:walk}}\enspace\hyperref[nt:48]{p.\,\pageref*{nt:48}} \\[2pt]
+$M,X,v$ & A matrix, a projective line and a nonzero representing vector. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:52]{p.\,\pageref*{nt:52}} \\[2pt]
+$D_M,\det$ & Absolute angular derivative and determinant. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:52]{p.\,\pageref*{nt:52}} \\[2pt]
+$\norm{\cdot}$ & Operator norm after normalization to absolute determinant one. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:56]{p.\,\pageref*{nt:56}} \\[2pt]
+$D$ & Absolute primitive determinant, with all common content removed. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:56]{p.\,\pageref*{nt:56}} \\[2pt]
+$g,A_i,n$ & A product, its markings and its word length. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:58]{p.\,\pageref*{nt:58}} \\[2pt]
+$T_w,f$ & Average pushforward for the conjugate walk and an input density. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:58]{p.\,\pageref*{nt:58}} \\[2pt]
+$B^{-1},g^{-1}$ & Inverse of the child map and inverse of the projective product. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:58]{p.\,\pageref*{nt:58}} \\[2pt]
+$T,p_g$ & Uniform operator and the full uniform probability of one map. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:64]{p.\,\pageref*{nt:64}} \\[2pt]
+$e,\log$ & Base of natural logarithms and natural logarithm. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:64]{p.\,\pageref*{nt:64}} \\[2pt]
+$R,u$ & Dyadic lower endpoints for the norm and the mass of a map. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:65]{p.\,\pageref*{nt:65}} \\[2pt]
+$\G,T_{\G},T_{w,\G}$ & One group and its uniform and weighted pushforward sums. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:66]{p.\,\pageref*{nt:66}} \\[2pt]
+$b_{\G},\norm{\cdot}_\infty$ & Peak density from a uniform input and the supremum norm. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:66]{p.\,\pageref*{nt:66}} \\[2pt]
+$D_{g^{-1}}$ & Angular derivative in absolute value of the inverse product. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:66]{p.\,\pageref*{nt:66}} \\[2pt]
+$L_1,L_2$ & Two exponential rates in the group estimates. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:73]{p.\,\pageref*{nt:73}} \\[2pt]
+$\tau$ & Ratio of log frequency to product length in the band estimate. & \hyperref[sec:groups]{\S\,\ref*{sec:groups}}\enspace\hyperref[nt:79]{p.\,\pageref*{nt:79}} \\[2pt]
+$\psi,P_N,N$ & Smooth band symbol, Fourier projection with this symbol and frequency scale. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:85]{p.\,\pageref*{nt:85}} \\[2pt]
+$i,j,e^{2ijx}$ & Imaginary unit, integer frequency and angular Fourier mode. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:85]{p.\,\pageref*{nt:85}} \\[2pt]
+$\lfloor\cdot\rfloor,n$ & Integer part and the length chosen for the output band. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:85]{p.\,\pageref*{nt:85}} \\[2pt]
+$p,L^p,\norm{\cdot}_p$ & Integrability exponent, function space and its norm. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:85]{p.\,\pageref*{nt:85}} \\[2pt]
+$p\to p$ & Operator norm on the corresponding function space. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:85]{p.\,\pageref*{nt:85}} \\[2pt]
+$\zeta$ & Arbitrarily small exponential loss in the band estimate. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:88]{p.\,\pageref*{nt:88}} \\[2pt]
+$Z,\chi,a_{g,Z}$ & Image length scale, smooth cutoff and partition function for one map. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:97]{p.\,\pageref*{nt:97}} \\[2pt]
+$f,I(g,f),\Phi$ & Second map, pair integral and difference of angular lifts. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:98]{p.\,\pageref*{nt:98}} \\[2pt]
+$k,I,\sigma,\beta$ & Relative matrix, identity, a sign and distance to the nearer signed identity. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:103]{p.\,\pageref*{nt:103}} \\[2pt]
+$L,H,\eta,U$ & Localization scale, slack factor, its small exponent and slope threshold. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:103]{p.\,\pageref*{nt:103}} \\[2pt]
+$b,\dist,\Phi'$ & Arbitrary decay order, distance to a set and angular derivative of the phase. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:110]{p.\,\pageref*{nt:110}} \\[2pt]
+$r$ & Order of differentiation. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:114]{p.\,\pageref*{nt:114}} \\[2pt]
+$V$ & Derivative scale on the large-slope portion of the integral. & \hyperref[sec:band]{\S\,\ref*{sec:band}}\enspace\hyperref[nt:115]{p.\,\pageref*{nt:115}} \\[2pt]
+$a,b',d,e'$ & Entries of the relative matrix in the moving orthonormal basis. & \hyperref[sec:tangencies]{\S\,\ref*{sec:tangencies}}\enspace\hyperref[nt:119]{p.\,\pageref*{nt:119}} \\[2pt]
+$v'_x$ & Unit tangent to the angular parametrization. & \hyperref[sec:tangencies]{\S\,\ref*{sec:tangencies}}\enspace\hyperref[nt:119]{p.\,\pageref*{nt:119}} \\[2pt]
+$\tr$ & Matrix trace. & \hyperref[sec:tangencies]{\S\,\ref*{sec:tangencies}}\enspace\hyperref[nt:129]{p.\,\pageref*{nt:129}} \\[2pt]
+$\lambda,Z_0$ & Scalar part and traceless part of the relative matrix. & \hyperref[sec:tangencies]{\S\,\ref*{sec:tangencies}}\enspace\hyperref[nt:135]{p.\,\pageref*{nt:135}} \\[2pt]
+$\varepsilon$ & Width of a cosine sublevel interval. & \hyperref[sec:tangencies]{\S\,\ref*{sec:tangencies}}\enspace\hyperref[nt:136]{p.\,\pageref*{nt:136}} \\[2pt]
+$a_0,\epsilon,C_\epsilon$ & Upper end of a dyadic range, divisor loss and its constant. & \hyperref[sec:tangencies]{\S\,\ref*{sec:tangencies}}\enspace\hyperref[nt:138]{p.\,\pageref*{nt:138}} \\[2pt]
+$o(1)$ & A quantity tending to zero at high frequency. & \hyperref[sec:interpolate]{\S\,\ref*{sec:interpolate}}\enspace\hyperref[nt:151]{p.\,\pageref*{nt:151}} \\[2pt]
+$w_A,\ell$ & Complex extension of the weights and exponential allowance per letter. & \hyperref[sec:interpolate]{\S\,\ref*{sec:interpolate}}\enspace\hyperref[nt:155]{p.\,\pageref*{nt:155}} \\[2pt]
+$p,s,\lambda$ & Chosen exponent, band decay order and their product. & \hyperref[sec:interpolate]{\S\,\ref*{sec:interpolate}}\enspace\hyperref[nt:157]{p.\,\pageref*{nt:157}} \\[2pt]
+$h,f_j,j$ & Smooth mean-zero input, its iterates and iteration number. & \hyperref[sec:interpolate]{\S\,\ref*{sec:interpolate}}\enspace\hyperref[nt:169]{p.\,\pageref*{nt:169}} \\[2pt]
+$\omega,C$ & Decay rate and multiplicative constant in the band induction. & \hyperref[sec:interpolate]{\S\,\ref*{sec:interpolate}}\enspace\hyperref[nt:169]{p.\,\pageref*{nt:169}} \\[2pt]
+$T_w^j$ & Iteration of the weighted pushforward for the conjugate walk. & \hyperref[sec:interpolate]{\S\,\ref*{sec:interpolate}}\enspace\hyperref[nt:169]{p.\,\pageref*{nt:169}} \\[2pt]
+$M$ & Frequency separating the low and high inputs to a group. & \hyperref[sec:interpolate]{\S\,\ref*{sec:interpolate}}\enspace\hyperref[nt:173]{p.\,\pageref*{nt:173}} \\[2pt]
+$i$ & Order of differentiation of the low input or inverse map. & \hyperref[sec:interpolate]{\S\,\ref*{sec:interpolate}}\enspace\hyperref[nt:183]{p.\,\pageref*{nt:183}} \\[2pt]
+$k,r,\mathrm i$ & Fourier index, number of derivatives gained and imaginary unit. & \hyperref[sec:interpolate]{\S\,\ref*{sec:interpolate}}\enspace\hyperref[nt:184]{p.\,\pageref*{nt:184}} \\[2pt]
+$v,t,j$ & Unit input, phase and index in the triple of stretches. & \hyperref[sec:stationary]{\S\,\ref*{sec:stationary}}\enspace\hyperref[nt:192]{p.\,\pageref*{nt:192}} \\[2pt]
+$\E$ & Expectation under independent uniform markings. & \hyperref[sec:stationary]{\S\,\ref*{sec:stationary}}\enspace\hyperref[nt:193]{p.\,\pageref*{nt:193}} \\[2pt]
+$\hat f_j(k)$ & Fourier coefficient of the iterate at frequency $k$. & \hyperref[sec:stationary]{\S\,\ref*{sec:stationary}}\enspace\hyperref[nt:202]{p.\,\pageref*{nt:202}} \\[2pt]
+$d$ & Distance between the arguments in a H\"older difference. & \hyperref[sec:stationary]{\S\,\ref*{sec:stationary}}\enspace\hyperref[nt:208]{p.\,\pageref*{nt:208}} \\[2pt]
+$BJS,\theta$ & Elliptic generator and angle of a projective rotation. & \hyperref[sec:stationary]{\S\,\ref*{sec:stationary}}\enspace\hyperref[nt:216]{p.\,\pageref*{nt:216}} \\[2pt]
+$C,C_0$ & Reversing isometry and its integral representative. & \hyperref[sec:reverse]{\S\,\ref*{sec:reverse}}\enspace\hyperref[nt:220]{p.\,\pageref*{nt:220}} \\[2pt]
+$W,A'_i$ & Reversed product and its transformed markings. & \hyperref[sec:reverse]{\S\,\ref*{sec:reverse}}\enspace\hyperref[nt:225]{p.\,\pageref*{nt:225}} \\[2pt]
+$D_W$ & Angular derivative in absolute value of the reversed product. & \hyperref[sec:reverse]{\S\,\ref*{sec:reverse}}\enspace\hyperref[nt:229]{p.\,\pageref*{nt:229}} \\[2pt]
+$-1,0,1,\infty$ & Lines labelled by slopes modulo three, with the first being the kernel of $B$. & \hyperref[sec:reverse]{\S\,\ref*{sec:reverse}}\enspace\hyperref[nt:231]{p.\,\pageref*{nt:231}} \\[2pt]
+$\operatorname{adj}$ & Adjugate of an integral matrix. & \hyperref[sec:reverse]{\S\,\ref*{sec:reverse}}\enspace\hyperref[nt:232]{p.\,\pageref*{nt:232}} \\[2pt]
+$Z,U,Z_0,U_0$ & Real and two-adic companion lines and their initial values. & \hyperref[sec:decoder]{\S\,\ref*{sec:decoder}}\enspace\hyperref[nt:235]{p.\,\pageref*{nt:235}} \\[2pt]
+$0,1,\infty$ & Labels of the three lines over the field of two elements. & \hyperref[sec:decoder]{\S\,\ref*{sec:decoder}}\enspace\hyperref[nt:235]{p.\,\pageref*{nt:235}} \\[2pt]
+$V,Y,j,\xi$ & Marked companion lines, image of infinity and new residue after the step. & \hyperref[sec:decoder]{\S\,\ref*{sec:decoder}}\enspace\hyperref[nt:236]{p.\,\pageref*{nt:236}} \\[2pt]
+$d,\mathbf1$ & Determinant score and indicator of a condition. & \hyperref[sec:decoder]{\S\,\ref*{sec:decoder}}\enspace\hyperref[nt:237]{p.\,\pageref*{nt:237}} \\[2pt]
+$\Rr$ & Change of the remaining product when the other reading is used. & \hyperref[sec:decoder]{\S\,\ref*{sec:decoder}}\enspace\hyperref[nt:237]{p.\,\pageref*{nt:237}} \\[2pt]
+$u,v,L(V)$ & Real coordinates of the marked line and its stretch under the alternative reading. & \hyperref[sec:decoder]{\S\,\ref*{sec:decoder}}\enspace\hyperref[nt:242]{p.\,\pageref*{nt:242}} \\[2pt]
+$b$ & Factor assigned to the new residue. & \hyperref[sec:decoder]{\S\,\ref*{sec:decoder}}\enspace\hyperref[nt:242]{p.\,\pageref*{nt:242}} \\[2pt]
+$f(Y,j)$ & Factor comparing the current residue to the marker. & \hyperref[sec:decoder]{\S\,\ref*{sec:decoder}}\enspace\hyperref[nt:247]{p.\,\pageref*{nt:247}} \\[2pt]
+$\mathcal O,q,H$ & Odds for the proposed letter, decision probability and logarithmic score. & \hyperref[sec:decoder]{\S\,\ref*{sec:decoder}}\enspace\hyperref[nt:247]{p.\,\pageref*{nt:247}} \\[2pt]
+$i,A_iJ$ & Stage of reverse reading and the second possible marking at that stage. & \hyperref[sec:decoder]{\S\,\ref*{sec:decoder}}\enspace\hyperref[nt:255]{p.\,\pageref*{nt:255}} \\[2pt]
+$q_i,H_i$ & Decision probability and score computed at forward step $i$. & \hyperref[sec:moments]{\S\,\ref*{sec:moments}}\enspace\hyperref[nt:259]{p.\,\pageref*{nt:259}} \\[2pt]
+$\E_g,a$ & Average conditional on a product and the positive parameter in Jensen's inequality. & \hyperref[sec:moments]{\S\,\ref*{sec:moments}}\enspace\hyperref[nt:264]{p.\,\pageref*{nt:264}} \\[2pt]
+$d_i$ & Column determinant score at step $i$. & \hyperref[sec:moments]{\S\,\ref*{sec:moments}}\enspace\hyperref[nt:271]{p.\,\pageref*{nt:271}} \\[2pt]
+$X,r_X,r_Z$ & Test line and the logarithmic derivatives on it and on the real companion. & \hyperref[sec:moments]{\S\,\ref*{sec:moments}}\enspace\hyperref[nt:272]{p.\,\pageref*{nt:272}} \\[2pt]
+$r_{X,i},r_{Z,i}$ & Logarithmic derivatives on the two evolving lines at step $i$. & \hyperref[sec:moments]{\S\,\ref*{sec:moments}}\enspace\hyperref[nt:272]{p.\,\pageref*{nt:272}} \\[2pt]
+$\ell,a,b,c,L_\ell$ & Row index, score multipliers and corresponding exponential rate. & \hyperref[sec:moments]{\S\,\ref*{sec:moments}}\enspace\hyperref[nt:275]{p.\,\pageref*{nt:275}} \\[2pt]
+$m,j$ & Moving marker and its marked image in the decision formula. & \hyperref[sec:diagonal]{\S\,\ref*{sec:diagonal}}\enspace\hyperref[nt:299]{p.\,\pageref*{nt:299}} \\[2pt]
+$F'$ & Evaluation after one step, with the marker reset. & \hyperref[sec:diagonal]{\S\,\ref*{sec:diagonal}}\enspace\hyperref[nt:299]{p.\,\pageref*{nt:299}} \\[2pt]
+$k,\Delta$ & Auxiliary multiplier and average of the two logarithmic derivatives. & \hyperref[sec:diagonal]{\S\,\ref*{sec:diagonal}}\enspace\hyperref[nt:300]{p.\,\pageref*{nt:300}} \\[2pt]
+$\M,\LL$ & Moment operator and its auxiliary operator off the diagonal. & \hyperref[sec:diagonal]{\S\,\ref*{sec:diagonal}}\enspace\hyperref[nt:300]{p.\,\pageref*{nt:300}} \\[2pt]
+$F,G$ & Positive test functions for the full space and for the diagonal. & \hyperref[sec:diagonal]{\S\,\ref*{sec:diagonal}}\enspace\hyperref[nt:307]{p.\,\pageref*{nt:307}} \\[2pt]
+$\sigma,\gamma$ & Sine of the separation angle and power relating the two operators. & \hyperref[sec:diagonal]{\S\,\ref*{sec:diagonal}}\enspace\hyperref[nt:314]{p.\,\pageref*{nt:314}} \\[2pt]
+$\sigma^\gamma$ & Factor that converts the auxiliary operator into the moment operator. & \hyperref[sec:diagonal]{\S\,\ref*{sec:diagonal}}\enspace\hyperref[nt:314]{p.\,\pageref*{nt:314}} \\[2pt]
+$C_*,V_*$ & Multiplier and positive majorant combining both tests. & \hyperref[sec:diagonal]{\S\,\ref*{sec:diagonal}}\enspace\hyperref[nt:318]{p.\,\pageref*{nt:318}} \\[2pt]
+$K_i,h_i,I$ & Indexed markings, cyclic sector positions and identity. & \hyperref[sec:tables]{\S\,\ref*{sec:tables}}\enspace\hyperref[nt:325]{p.\,\pageref*{nt:325}} \\[2pt]
+$t,i,j$ & Folded first coordinate, current sector and next sector. & \hyperref[sec:tables]{\S\,\ref*{sec:tables}}\enspace\hyperref[nt:330]{p.\,\pageref*{nt:330}} \\[2pt]
+$K_i^{-1},K_j^{-1}$ & Inverse markings for the input and output charts. & \hyperref[sec:tables]{\S\,\ref*{sec:tables}}\enspace\hyperref[nt:330]{p.\,\pageref*{nt:330}} \\[2pt]
+$v,i,j$ & Second folded coordinate, its sector and its knot index. & \hyperref[sec:tables]{\S\,\ref*{sec:tables}}\enspace\hyperref[nt:332]{p.\,\pageref*{nt:332}} \\[2pt]
+$U\bmod 16,\ U\bmod 32$ & State of the binary line and precision for the next step. & \hyperref[sec:tables]{\S\,\ref*{sec:tables}}\enspace\hyperref[nt:339]{p.\,\pageref*{nt:339}} \\[2pt]
+$x,y$ & Coordinates of a primitive representative of the binary line. & \hyperref[sec:tables]{\S\,\ref*{sec:tables}}\enspace\hyperref[nt:340]{p.\,\pageref*{nt:340}} \\[2pt]
+$J_X,J_Z$ & Angular Jacobians of the step at the two lines. & \hyperref[sec:curvature]{\S\,\ref*{sec:curvature}}\enspace\hyperref[nt:346]{p.\,\pageref*{nt:346}} \\[2pt]
+$W_A$ & Coefficient of the summand for marking $A$. & \hyperref[sec:curvature]{\S\,\ref*{sec:curvature}}\enspace\hyperref[nt:346]{p.\,\pageref*{nt:346}} \\[2pt]
+$D_{BA}$ & Angular derivative in absolute value of a single marked step. & \hyperref[sec:curvature]{\S\,\ref*{sec:curvature}}\enspace\hyperref[nt:346]{p.\,\pageref*{nt:346}} \\[2pt]
+$M,A_*,\theta$ & Normalized matrix, larger squared singular value and angle to a singular direction. & \hyperref[sec:curvature]{\S\,\ref*{sec:curvature}}\enspace\hyperref[nt:360]{p.\,\pageref*{nt:360}} \\[2pt]
+$u,z$ & Chart vector and its affine complex representation before or after a linear map. & \hyperref[sec:curvature]{\S\,\ref*{sec:curvature}}\enspace\hyperref[nt:361]{p.\,\pageref*{nt:361}} \\[2pt]
+$\mathbb C$ & Complex plane used for the metric calculation. & \hyperref[sec:curvature]{\S\,\ref*{sec:curvature}}\enspace\hyperref[nt:361]{p.\,\pageref*{nt:361}} \\[2pt]
+$a_0,b_0,c_0,d_0,t'$ & Entries of an integral chart transition and the output coordinate. & \hyperref[sec:mesh]{\S\,\ref*{sec:mesh}}\enspace\hyperref[nt:369]{p.\,\pageref*{nt:369}} \\[2pt]
+$d_1,d_2,s_*$ & Logarithmic derivative bounds and maximum slope of the target interpolant. & \hyperref[sec:mesh]{\S\,\ref*{sec:mesh}}\enspace\hyperref[nt:371]{p.\,\pageref*{nt:371}} \\[2pt]
+$f,h$ & Function under chord interpolation and length of its interval. & \hyperref[sec:mesh]{\S\,\ref*{sec:mesh}}\enspace\hyperref[nt:380]{p.\,\pageref*{nt:380}} \\[2pt]
+$\theta$ & Vertex bound for the ratio of the operator output to its input function. & \hyperref[sec:mesh]{\S\,\ref*{sec:mesh}}\enspace\hyperref[nt:380]{p.\,\pageref*{nt:380}} \\[2pt]
+$S_0,r,w$ & Fixed-point scale, fractional position and scaled floor for interpolation. & \hyperref[sec:integer]{\S\,\ref*{sec:integer}}\enspace\hyperref[nt:389]{p.\,\pageref*{nt:389}} \\[2pt]
+$\lfloor\cdot\rfloor$ & Greatest integer no larger than its argument. & \hyperref[sec:integer]{\S\,\ref*{sec:integer}}\enspace\hyperref[nt:389]{p.\,\pageref*{nt:389}} \\[2pt]
+$x,y,d_0,l,m$ & Numerator, denominator, root order, divisor and scaled upper bound in the integer check. & \hyperref[sec:integer]{\S\,\ref*{sec:integer}}\enspace\hyperref[nt:395]{p.\,\pageref*{nt:395}} \\[2pt]
+$G,H,D,R,k$ & Integral pair, common absolute determinant, size parameter and relative matrix. & \hyperref[sec:lattice]{\S\,\ref*{sec:lattice}}\enspace\hyperref[nt:416]{p.\,\pageref*{nt:416}} \\[2pt]
+$\beta(k),a,v,\varepsilon$ & Distance to the signed identities, distance cutoff, trace cutoff and arbitrary positive loss. & \hyperref[sec:lattice]{\S\,\ref*{sec:lattice}}\enspace\hyperref[nt:416]{p.\,\pageref*{nt:416}} \\[2pt]
+$M,q$ & Primitive numerator matrix and least positive denominator of the relative matrix. & \hyperref[sec:lattice]{\S\,\ref*{sec:lattice}}\enspace\hyperref[nt:420]{p.\,\pageref*{nt:420}} \\[2pt]
+$\Lambda,z,l$ & Congruence lattice of rows, a primitive row and its positive multiplier. & \hyperref[sec:lattice]{\S\,\ref*{sec:lattice}}\enspace\hyperref[nt:422]{p.\,\pageref*{nt:422}} \\[2pt]
+$C,T_0$ & Norm comparison constant and upper bound on row length. & \hyperref[sec:lattice]{\S\,\ref*{sec:lattice}}\enspace\hyperref[nt:422]{p.\,\pageref*{nt:422}} \\[2pt]
+\end{longtable}
+\endgroup
+
+\end{document}

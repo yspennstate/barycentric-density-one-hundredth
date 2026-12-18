@@ -1,0 +1,591 @@
+{
+  "labels": {
+    "nt:103": [
+      "3",
+      "3",
+      "section*.19"
+    ],
+    "nt:110": [
+      "3",
+      "3",
+      "section*.20"
+    ],
+    "nt:114": [
+      "3",
+      "3",
+      "section*.21"
+    ],
+    "nt:115": [
+      "3",
+      "4",
+      "section*.22"
+    ],
+    "nt:119": [
+      "4",
+      "4",
+      "section*.23"
+    ],
+    "nt:129": [
+      "4",
+      "4",
+      "section*.24"
+    ],
+    "nt:135": [
+      "4",
+      "4",
+      "section*.25"
+    ],
+    "nt:136": [
+      "4",
+      "4",
+      "section*.26"
+    ],
+    "nt:138": [
+      "4",
+      "4",
+      "section*.27"
+    ],
+    "nt:151": [
+      "5",
+      "5",
+      "section*.28"
+    ],
+    "nt:155": [
+      "5",
+      "5",
+      "section*.29"
+    ],
+    "nt:157": [
+      "5",
+      "5",
+      "section*.30"
+    ],
+    "nt:169": [
+      "5",
+      "5",
+      "section*.31"
+    ],
+    "nt:173": [
+      "5",
+      "5",
+      "section*.32"
+    ],
+    "nt:183": [
+      "5",
+      "5",
+      "section*.33"
+    ],
+    "nt:184": [
+      "5",
+      "5",
+      "section*.34"
+    ],
+    "nt:192": [
+      "6",
+      "6",
+      "section*.35"
+    ],
+    "nt:193": [
+      "6",
+      "6",
+      "section*.36"
+    ],
+    "nt:202": [
+      "6",
+      "6",
+      "section*.37"
+    ],
+    "nt:208": [
+      "6",
+      "6",
+      "section*.38"
+    ],
+    "nt:216": [
+      "6",
+      "6",
+      "section*.39"
+    ],
+    "nt:220": [
+      "7",
+      "7",
+      "section*.40"
+    ],
+    "nt:225": [
+      "7",
+      "7",
+      "section*.41"
+    ],
+    "nt:229": [
+      "7",
+      "7",
+      "section*.42"
+    ],
+    "nt:231": [
+      "7",
+      "7",
+      "section*.43"
+    ],
+    "nt:232": [
+      "7",
+      "7",
+      "section*.44"
+    ],
+    "nt:235": [
+      "8",
+      "7",
+      "section*.45"
+    ],
+    "nt:236": [
+      "8",
+      "7",
+      "section*.46"
+    ],
+    "nt:237": [
+      "8",
+      "7",
+      "section*.47"
+    ],
+    "nt:242": [
+      "8",
+      "8",
+      "section*.48"
+    ],
+    "nt:247": [
+      "8",
+      "8",
+      "section*.49"
+    ],
+    "nt:255": [
+      "8",
+      "8",
+      "section*.51"
+    ],
+    "nt:259": [
+      "9",
+      "8",
+      "section*.52"
+    ],
+    "nt:264": [
+      "9",
+      "8",
+      "section*.53"
+    ],
+    "nt:271": [
+      "9",
+      "8",
+      "section*.54"
+    ],
+    "nt:272": [
+      "9",
+      "8",
+      "section*.55"
+    ],
+    "nt:275": [
+      "4",
+      "9",
+      "section*.56"
+    ],
+    "nt:299": [
+      "10",
+      "9",
+      "section*.57"
+    ],
+    "nt:300": [
+      "10",
+      "9",
+      "section*.58"
+    ],
+    "nt:307": [
+      "5",
+      "9",
+      "section*.59"
+    ],
+    "nt:314": [
+      "10",
+      "9",
+      "section*.60"
+    ],
+    "nt:318": [
+      "10",
+      "9",
+      "section*.61"
+    ],
+    "nt:325": [
+      "11",
+      "10",
+      "section*.62"
+    ],
+    "nt:330": [
+      "11",
+      "10",
+      "section*.63"
+    ],
+    "nt:332": [
+      "11",
+      "10",
+      "section*.64"
+    ],
+    "nt:339": [
+      "11",
+      "10",
+      "section*.65"
+    ],
+    "nt:34": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "nt:340": [
+      "11",
+      "10",
+      "section*.66"
+    ],
+    "nt:346": [
+      "12",
+      "10",
+      "section*.68"
+    ],
+    "nt:35": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "nt:360": [
+      "12",
+      "11",
+      "section*.71"
+    ],
+    "nt:361": [
+      "12",
+      "11",
+      "section*.72"
+    ],
+    "nt:369": [
+      "13",
+      "11",
+      "section*.73"
+    ],
+    "nt:37": [
+      "1",
+      "1",
+      "section*.3"
+    ],
+    "nt:371": [
+      "13",
+      "11",
+      "section*.74"
+    ],
+    "nt:380": [
+      "13",
+      "11",
+      "section*.76"
+    ],
+    "nt:389": [
+      "14",
+      "11",
+      "section*.77"
+    ],
+    "nt:39": [
+      "1",
+      "1",
+      "section*.4"
+    ],
+    "nt:395": [
+      "14",
+      "12",
+      "section*.78"
+    ],
+    "nt:416": [
+      "15",
+      "12",
+      "section*.80"
+    ],
+    "nt:420": [
+      "15",
+      "12",
+      "section*.81"
+    ],
+    "nt:422": [
+      "15",
+      "13",
+      "section*.82"
+    ],
+    "nt:44": [
+      "1",
+      "2",
+      "section*.5"
+    ],
+    "nt:48": [
+      "1",
+      "2",
+      "section*.6"
+    ],
+    "nt:52": [
+      "2",
+      "2",
+      "section*.7"
+    ],
+    "nt:56": [
+      "2",
+      "2",
+      "section*.8"
+    ],
+    "nt:58": [
+      "2",
+      "2",
+      "section*.9"
+    ],
+    "nt:64": [
+      "2",
+      "2",
+      "section*.10"
+    ],
+    "nt:65": [
+      "2",
+      "2",
+      "section*.11"
+    ],
+    "nt:66": [
+      "2",
+      "2",
+      "section*.12"
+    ],
+    "nt:73": [
+      "2",
+      "3",
+      "section*.13"
+    ],
+    "nt:79": [
+      "2",
+      "3",
+      "section*.14"
+    ],
+    "nt:85": [
+      "3",
+      "3",
+      "section*.15"
+    ],
+    "nt:88": [
+      "3",
+      "3",
+      "section*.16"
+    ],
+    "nt:97": [
+      "3",
+      "3",
+      "section*.17"
+    ],
+    "nt:98": [
+      "3",
+      "3",
+      "section*.18"
+    ],
+    "sec:band": [
+      "3",
+      "3",
+      "section.3"
+    ],
+    "sec:curvature": [
+      "12",
+      "10",
+      "section.12"
+    ],
+    "sec:decoder": [
+      "8",
+      "7",
+      "section.8"
+    ],
+    "sec:diagonal": [
+      "10",
+      "9",
+      "section.10"
+    ],
+    "sec:groups": [
+      "2",
+      "2",
+      "section.2"
+    ],
+    "sec:integer": [
+      "14",
+      "11",
+      "section.14"
+    ],
+    "sec:interpolate": [
+      "5",
+      "5",
+      "section.5"
+    ],
+    "sec:lattice": [
+      "15",
+      "12",
+      "section.15"
+    ],
+    "sec:mesh": [
+      "13",
+      "11",
+      "section.13"
+    ],
+    "sec:moments": [
+      "9",
+      "8",
+      "section.9"
+    ],
+    "sec:reverse": [
+      "7",
+      "7",
+      "section.7"
+    ],
+    "sec:stationary": [
+      "6",
+      "6",
+      "section.6"
+    ],
+    "sec:tables": [
+      "11",
+      "10",
+      "section.11"
+    ],
+    "sec:tangencies": [
+      "4",
+      "4",
+      "section.4"
+    ],
+    "sec:walk": [
+      "1",
+      "1",
+      "section.1"
+    ]
+  },
+  "pdf": "8e480cce25367288b5daa94f80cbeedb1c01fd982e14cefd13d27b831637c772",
+  "review": {
+    "items": {
+      "70:A_1": {
+        "reason": "First letter of the marked product.",
+        "row": 22
+      },
+      "70:A_n": {
+        "reason": "Last letter of the marked product.",
+        "row": 22
+      },
+      "70:D^2": {
+        "reason": "Square of the primitive determinant in the second estimate.",
+        "row": 21
+      },
+      "70:H^2": {
+        "reason": "Square of the slack factor from localization.",
+        "row": 42
+      },
+      "70:L^1": {
+        "reason": "Special case of the norm convention at exponent one.",
+        "row": 36
+      },
+      "70:L_\\ell^n": {
+        "reason": "The nth power of the rate for one row of the certificate.",
+        "row": 86
+      },
+      "70:N^{-r}": {
+        "reason": "Power saving from r integrations by parts.",
+        "row": 60
+      },
+      "70:N^{-s}": {
+        "reason": "Decay in frequency at order s.",
+        "row": 54
+      },
+      "70:O_b": {
+        "reason": "Implicit constant may depend on the decay order b in row 43.",
+        "row": 17
+      },
+      "70:O_i": {
+        "reason": "Constant depending on differentiation index i from row 59.",
+        "row": 17
+      },
+      "70:O_r": {
+        "reason": "Constant depending on the derivative order displayed in row 44.",
+        "row": 17
+      },
+      "70:R^2": {
+        "reason": "Square of the dyadic norm scale.",
+        "row": 27
+      },
+      "70:R^3": {
+        "reason": "Cubic norm scale in the off-diagonal contribution.",
+        "row": 27
+      },
+      "70:R^5": {
+        "reason": "Fifth power of the norm scale in the counting estimate.",
+        "row": 27
+      },
+      "70:R^{15/2}": {
+        "reason": "Norm scale to power fifteen halves in the second estimate.",
+        "row": 27
+      },
+      "70:R^{5/2}": {
+        "reason": "Norm scale raised to five halves in the first packet estimate.",
+        "row": 27
+      },
+      "70:T_0^2": {
+        "reason": "Square of the upper bound for the longer row.",
+        "row": 118
+      },
+      "70:V^r": {
+        "reason": "Derivative scale raised to the number of differentiations.",
+        "row": 45
+      },
+      "70:Z^2": {
+        "reason": "Square of the cutoff scale normalizing the partition.",
+        "row": 39
+      },
+      "70:b_\\G^{23}": {
+        "reason": "Power twenty-three of the packet density bound.",
+        "row": 29
+      },
+      "70:e^\\elln": {
+        "reason": "Exponential loss from replacing the letter distribution by a nearby one.",
+        "row": 53
+      },
+      "70:e^\\tau": {
+        "reason": "Exponential of the splitting threshold.",
+        "row": 32
+      },
+      "70:e^\\zetan": {
+        "reason": "Exponential of the admissible loss times product length.",
+        "row": 38
+      },
+      "70:e^{-0.0075}": {
+        "reason": "Explicit single-step moment bound in exponential notation.",
+        "row": 26
+      },
+      "70:e^{-0.008}": {
+        "reason": "Fixed numerical exponential upper bound for the margins.",
+        "row": 26
+      },
+      "70:e^{-\\omega(j-n)}": {
+        "reason": "Same damping at the earlier iterate j minus n.",
+        "row": 56
+      },
+      "70:e^{-\\omegaj}": {
+        "reason": "Exponential damping at step j in the band induction.",
+        "row": 56
+      },
+      "70:e^{0.8n}": {
+        "reason": "Explicit exponential bound with the length from row 22.",
+        "row": 26
+      },
+      "70:e^{bd}": {
+        "reason": "Exponential tilting by the multiplier b and determinant score d from row 74.",
+        "row": 86
+      },
+      "70:q^2": {
+        "reason": "Square of the cleared denominator, equal to the determinant by normalization.",
+        "row": 116
+      },
+      "70:u^2": {
+        "reason": "Square of the coordinate in Q. In the packet estimates the squared mass uses row 27.",
+        "row": 7
+      }
+    },
+    "source": "11ed496ff152864363bc660db9d91f751f41475c113c5027c1bd81e9cbf809fb"
+  },
+  "source": "11ed496ff152864363bc660db9d91f751f41475c113c5027c1bd81e9cbf809fb",
+  "version": "1.0"
+}
